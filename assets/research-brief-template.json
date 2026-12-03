@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "confirmed_at": null,
+  "timezone": "Asia/Shanghai",
+  "audience": null,
+  "output_format": null,
+  "depth": null,
+  "period": {
+    "start": null,
+    "end": null,
+    "cutoff": null,
+    "mode": null,
+    "reporting_rule": null,
+    "cutoff_rule": null
+  },
+  "industries": [
+    {
+      "industry_id": null,
+      "industry": null,
+      "product_scope": null,
+      "business_direction": null,
+      "buyer_roles": [],
+      "markets": [],
+      "languages": [],
+      "research_questions": [],
+      "advertising_channels": [],
+      "known_client_facts": [],
+      "missing_inputs": [],
+      "previous_report": null,
+      "previous_evidence": null
+    }
+  ],
+  "schedule": {"frequency": null, "run_time": null, "delivery": null}
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Daniel_市场调研"
+  short_description: "完整行业与多市场调研，核验来源并判断广告影响，支持月报更新和 Markdown/PDF 交付"
+  default_prompt: "使用 $daniel-market-research，先确认行业、业务方向、市场、时间、研究目的和输出格式，再完成带来源的市场调研及广告影响分析。"
+policy:
+  allow_implicit_invocation: true
